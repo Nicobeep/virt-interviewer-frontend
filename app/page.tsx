@@ -302,7 +302,7 @@ export default function ChatPage() {
           {messages.length === 0 && status === "ready" && (
             <div className="empty">
               <h2>Ready when you are</h2>
-              <p>Type a message below to start the interview.</p>
+              <p>Type a message below to start the interview. By <a style={{color:"inherit"}} href="https://nicobeep.github.io/nicolecheng/" rel="author noopener noreferrer" target="_blank">Nicole Cheng</a>.</p>
             </div>
           )}
 
